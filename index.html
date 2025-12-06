@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name — projects, about, contact." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#" class="logo">Your Name</a>
+        <p class="tagline">Software engineer · Open-source enthusiast</p>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi — I’m Your Name.</h1>
+          <p>I build useful things on the web. I focus on user-friendly, maintainable code and clean design.</p>
+          <p class="hero-cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn outline" href="#contact">Get in touch</a>
+          </p>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-placeholder">Photo</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About</h2>
+        <p>Short paragraph about you — your skills, background, and what you’re looking for. Replace this text with a quick summary of your experience and interests.</p>
+        <ul class="skills">
+          <li>JavaScript / TypeScript</li>
+          <li>HTML & CSS</li>
+          <li>React / Vue / SSGs</li>
+          <li>Testing & CI</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Project One</h3>
+            <p>Short description of the project, the tech used, and your role. Link to the repo or live demo.</p>
+            <p class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live</a> · <a href="#" target="_blank" rel="noopener">Code</a>
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Two</h3>
+            <p>Short description of the project, the tech used, and your role.</p>
+            <p class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live</a> · <a href="#" target="_blank" rel="noopener">Code</a>
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Three</h3>
+            <p>Short description of the project, the tech used, and your role.</p>
+            <p class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live</a> · <a href="#" target="_blank" rel="noopener">Code</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>If you’d like to work together or just say hi, send an email or reach out on GitHub/LinkedIn.</p>
+        <p class="contact-links">
+          <a href="mailto:you@example.com" class="btn primary">Email me</a>
+          <a href="#" class="btn outline" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" class="btn outline" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>

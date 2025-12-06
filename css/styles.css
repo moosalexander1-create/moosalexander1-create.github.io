@@ -1,0 +1,50 @@
+:root{
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --text:#0f1724;
+  --muted:#556075;
+  --accent:#0b84ff;
+  --radius:12px;
+  --container:1100px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+.container{max-width:var(--container);margin:0 auto;padding:2rem}
+
+.site-header{background:transparent;padding:1rem 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand .logo{font-weight:700;font-size:1.1rem;text-decoration:none;color:var(--text)}
+.brand .tagline{margin:0;color:var(--muted);font-size:0.9rem}
+
+.nav a{margin-left:1rem;color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--text)}
+
+.hero{padding:4rem 0}
+.hero-inner{display:flex;gap:2rem;align-items:center}
+.hero-text{flex:1}
+.hero-text h1{font-size:2.2rem;margin:0 0 .5rem}
+.hero-text p{color:var(--muted);margin:0 0 1rem}
+.hero-photo{width:220px;flex:0 0 220px}
+.photo-placeholder{background:linear-gradient(135deg,#e6eefc,#f7fbff);height:220px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:8px;text-decoration:none;font-weight:600}
+.btn.primary{background:var(--accent);color:white}
+.btn.outline{border:1px solid #d6dbe6;color:var(--text);background:white}
+
+.section{padding:3rem 0}
+.section h2{margin-top:0}
+.skills{display:flex;gap:.5rem;list-style:none;padding:0;margin:.5rem 0 0}
+.skills li{background:var(--card);padding:.4rem .6rem;border-radius:8px;border:1px solid #eef2f6;color:var(--muted)}
+
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+.project-card{background:var(--card);padding:1rem;border-radius:12px;border:1px solid #e9eef6}
+.project-card h3{margin:.2rem 0 .5rem}
+.project-links a{color:var(--accent);text-decoration:none;font-weight:600}
+
+.site-footer{padding:2rem 0;border-top:1px solid #e9eef6;color:var(--muted);text-align:center}
+@media (max-width:800px){
+  .hero-inner{flex-direction:column}
+  .hero-photo{width:160px;height:160px}
+}
